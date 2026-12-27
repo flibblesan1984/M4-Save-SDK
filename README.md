@@ -2,7 +2,7 @@
 
 Add high scores, settings and game progress to an Amstrad Plus cartridge. The **Universal Save SDK** lets one game use the same 16 KiB save on PicoGX and M4 WiFi. It also works on PicoGX alone.
 
-**[Download the complete SDK](https://github.com/sosborne-godaddy/M4-Save-SDK/releases/download/v2.1.1/M4-Save-SDK-v2.1.1.zip)** | [Universal test cartridge](https://github.com/sosborne-godaddy/M4-Save-SDK/releases/download/v2.1.1/UNIVERSAL.cpr) | [Release notes](https://github.com/sosborne-godaddy/M4-Save-SDK/releases/tag/v2.1.1) | [Checksums](https://github.com/sosborne-godaddy/M4-Save-SDK/releases/download/v2.1.1/SHA256SUMS.txt)
+**[Download the complete SDK](https://github.com/flibblesan1984/M4-Save-SDK/releases/download/v2.1.1/M4-Save-SDK-v2.1.1.zip)** | [Universal test cartridge](https://github.com/flibblesan1984/M4-Save-SDK/releases/download/v2.1.1/UNIVERSAL.cpr) | [Release notes](https://github.com/flibblesan1984/M4-Save-SDK/releases/tag/v2.1.1) | [Checksums](https://github.com/flibblesan1984/M4-Save-SDK/releases/download/v2.1.1/SHA256SUMS.txt)
 
 ## PicoGX write timing in v2.1.1
 
@@ -16,8 +16,8 @@ Rebuild games using either the Universal or v1 library to pick up the new PicoGX
 
 | M4 launcher | Minimum version for the universal library | How to launch from BASIC |
 | --- | --- | --- |
-| [M4 Navigator](https://github.com/sosborne-godaddy/M4-Navigator) | [v1.3.0](https://github.com/sosborne-godaddy/M4-Navigator/releases/tag/v1.3.0) | Type `\|NAV` and select the CPR in the file browser. |
-| [M4RUN](https://github.com/sosborne-godaddy/M4RUN) | [v1.1.0](https://github.com/sosborne-godaddy/M4RUN/releases/tag/v1.1.0) | Type `\|M4RUN` for the cartridge picker or `\|M4RUN,"GAME.CPR"` to launch directly. |
+| [M4 Navigator](https://github.com/flibblesan1984/M4-Navigator) | [v1.3.0](https://github.com/flibblesan1984/M4-Navigator/releases/tag/v1.3.0) | Type `\|NAV` and select the CPR in the file browser. |
+| [M4RUN](https://github.com/flibblesan1984/M4RUN) | [v1.1.0](https://github.com/flibblesan1984/M4RUN/releases/tag/v1.1.0) | Type `\|M4RUN` for the cartridge picker or `\|M4RUN,"GAME.CPR"` to launch directly. |
 
 ## New games
 
