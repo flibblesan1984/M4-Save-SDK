@@ -60,3 +60,9 @@ To move progress, wait for card activity to finish and power off. Back up the de
 Start with a fresh test filename or back up and move any previous test save first. See the [universal test instructions](Universal/README.md#try-the-example) for the transfer sequence and error colours.
 
 Before v2.1.1, the 367-byte universal example passed a physical PicoGX to M4 to PicoGX round trip without conversion. It also passed four launches on PicoGX firmware 1.2.2. The maximum payload was tested in CPCSyntaxError only. [Test details](Universal/README.md#verification)
+
+## Licence
+
+The [MIT License](LICENSE) covers the M4 Save SDK, including the v1, v2 and Universal libraries, examples and test tools. You can modify the SDK and include it in free or commercial games. Include the copyright and permission notice with copies or substantial portions of the SDK. A practical option is to ship the licence text in your game's documentation.
+
+You choose the licence for your own game code. M4 and PicoGX firmware and separate launchers have their own terms.
