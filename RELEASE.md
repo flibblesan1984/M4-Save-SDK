@@ -16,7 +16,7 @@ The previous hardware result was for Midnight Run GX. The new SDK examples passe
 
 Download **M4-Save-SDK-v2.1.1.zip** for the libraries, guides, examples and tests. The three example cartridges and SHA256SUMS.txt are also available separately.
 
-- [Universal integration guide](https://github.com/sosborne-godaddy/M4-Save-SDK/blob/v2.1.1/Universal/README.md)
-- [PicoGX timing and callback](https://github.com/sosborne-godaddy/M4-Save-SDK/blob/v2.1.1/PicoGX-timing.md)
-- [Legacy v1 guide](https://github.com/sosborne-godaddy/M4-Save-SDK/blob/v2.1.1/V1.md)
-- [Low-level M4SAVE v2 guide](https://github.com/sosborne-godaddy/M4-Save-SDK/blob/v2.1.1/V2/README.md)
+- [Universal integration guide](https://github.com/flibblesan1984/M4-Save-SDK/blob/v2.1.1/Universal/README.md)
+- [PicoGX timing and callback](https://github.com/flibblesan1984/M4-Save-SDK/blob/v2.1.1/PicoGX-timing.md)
+- [Legacy v1 guide](https://github.com/flibblesan1984/M4-Save-SDK/blob/v2.1.1/V1.md)
+- [Low-level M4SAVE v2 guide](https://github.com/flibblesan1984/M4-Save-SDK/blob/v2.1.1/V2/README.md)

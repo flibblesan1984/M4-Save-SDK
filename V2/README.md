@@ -2,9 +2,9 @@
 
 **Starting a new dual-device game?** Use the [Universal Save SDK](../Universal/README.md) and [choose a unique game ID](../Universal/README.md#choose-a-unique-game-id). This lower-level guide is for developers who manage their own file layout and PicoGX support.
 
-Use v2 when a game needs more than the first 128 bytes of its 16 KiB save. Install [M4 Navigator](https://github.com/sosborne-godaddy/M4-Navigator) v1.3.0 or [M4RUN](https://github.com/sosborne-godaddy/M4RUN) v1.1.0 or later. Earlier stable releases only support v1.
+Use v2 when a game needs more than the first 128 bytes of its 16 KiB save. Install [M4 Navigator](https://github.com/flibblesan1984/M4-Navigator) v1.3.0 or [M4RUN](https://github.com/flibblesan1984/M4RUN) v1.1.0 or later. Earlier stable releases only support v1.
 
-Downloads for [M4-Navigator](https://github.com/sosborne-godaddy/M4-Navigator/releases/tag/v1.3.0) and [M4RUN](https://github.com/sosborne-godaddy/M4RUN/releases/tag/v1.1.0).
+Downloads for [M4-Navigator](https://github.com/flibblesan1984/M4-Navigator/releases/tag/v1.3.0) and [M4RUN](https://github.com/flibblesan1984/M4RUN/releases/tag/v1.1.0).
 
 ## PicoGX timing in SDK v2.1.1
 
